@@ -4,35 +4,36 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+		<link rel="icon" type="image/png" href="images/flower.png" />
 		<link rel="stylesheet" href="projectdetail.css" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
 			rel="stylesheet" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
 			rel="stylesheet" />
 		<title>Silja Sihvo - EasyKitchen</title>
 	</head>
 	<body>
+		<main id="page-top" tabindex="-1" class="has-live-link">
 		<div class="back-wrapper">
 			<a href="index.html#project-easykitchen" class="back-btn">
 				<span class="back-arrow">&#8592;</span> Back
 			</a>
 		</div>
 
-		<section class="project-hero">
+		<div class="project-hero">
 			<img
-				src="/images/easykitchen-hero.png"
+				src="images/easykitchen-hero.png"
 				alt="EasyKitchen App Mockup"
 				class="hero-img" />
-		</section>
+		</div>
 
 		<section class="project-intro">
 			<h1>EasyKitchen Organisation App</h1>
+			<a class="live-site-link" href="https://i552394.luna.fhict.nl/easy-kitchen/" target="_blank" rel="noopener" aria-label="Go to live site (opens in a new tab)">Go to live site</a>
 
 			<div class="project-meta">
 				<div class="meta-item">
@@ -103,7 +104,7 @@
 			</ul>
 			<div class="img-placeholder">
 				<img
-					src="/images/research.png"
+					src="images/research.png"
 					alt="MoSCoW prioritization chart" />
 			</div>
 		</section>
@@ -119,7 +120,7 @@
 				landing on a clean logo that fits the kitchen theme.
 			</p>
 			<div class="img-placeholder">
-				<img src="/images/logo-process.png" alt="Logo design process" />
+				<img src="images/logo-process.png" alt="Logo design process" />
 			</div>
 
 			<h3>Wireframing & Prototyping</h3>
@@ -162,7 +163,7 @@
 				</li>
 			</ul>
 			<div class="img-placeholder">
-				<img src="/images/code.png" alt="Pinia store code snippet" />
+				<img src="images/code.png" alt="Pinia store code snippet" />
 			</div>
 		</section>
 
@@ -180,18 +181,13 @@
 			</p>
 		</section>
 
-		<div class="cta-btn">Back To Top</div>
+		<a class="cta-btn" href="#page-top">Back to Top</a>
+		</main>
 
-		<div class="lightbox" id="lightbox">
-			<span class="lightbox-close">&times;</span>
+		<dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+			<button class="lightbox-close" type="button" aria-label="Close screenshot preview" autofocus>&times;</button>
 			<img class="lightbox-img" id="lightbox-img" alt="" />
-		</div>
-
-		<script>
-			document.querySelector(".cta-btn").addEventListener("click", () => {
-				window.scrollTo({ top: 0, behavior: "smooth" });
-			});
-		</script>
+		</dialog>
 		<script src="lightbox.js"></script>
 	</body>
 </html>

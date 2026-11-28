@@ -3,33 +3,35 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/png" href="images/flower.png" />
 		<link rel="stylesheet" href="projectdetail.css" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
 			rel="stylesheet" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
 			rel="stylesheet" />
 		<title>Silja Sihvo - CZ ZorgVinder Improvement</title>
 	</head>
 	<body>
+		<main id="page-top" tabindex="-1">
+		<div class="back-wrapper">
 		<a href="index.html#project-cz" class="back-btn">
 			<span class="back-arrow">&#8592;</span> Back
 		</a>
+		</div>
 
-		<section class="project-hero">
+		<div class="project-hero">
 			<img
-				src="/images/cz-hero.png"
+				src="images/cz-hero.png"
 				alt="CZ ZorgVinder mockup"
 				class="hero-img" />
-		</section>
+		</div>
 
 		<section class="project-intro">
-			<h2>CZ ZorgVinder Improvement</h2>
+			<h1>CZ ZorgVinder Improvement</h1>
 			<div class="project-meta">
 				<div class="meta-item">
 					<span class="meta-label">Role</span>
@@ -126,7 +128,7 @@
 				>Conclusion of user research and CZ interview</span
 			>
 			<img
-				src="/images/cz-research.png"
+				src="images/cz-research.png"
 				alt="Research affinity map and competitor analysis"
 				class="section-img" />
 		</section>
@@ -162,13 +164,13 @@
 			</ul>
 			<span class="img-label">CZ's information on clinics</span>
 			<img
-				src="/images/CZ-img.png"
-				alt="Before and after UI comparison"
+				src="images/CZ-img.png"
+				alt="Original CZ clinic information"
 				class="section-img" />
 			<span class="img-label">My design on clinic information</span>
 			<img
-				src="/images/cz-after.png"
-				alt="Before and after UI comparison"
+				src="images/cz-after.png"
+				alt="Redesigned CZ clinic information"
 				class="section-img" />
 		</section>
 
@@ -206,7 +208,7 @@
 				>Clinic information change after user testing</span
 			>
 			<img
-				src="/images/cz-iterations.png"
+				src="images/cz-iterations.png"
 				alt="Component iteration from v1 to final"
 				class="section-img" />
 		</section>
@@ -228,18 +230,13 @@
 			</p>
 		</section>
 
-		<div class="cta-btn">Back To Top</div>
+		<a class="cta-btn" href="#page-top">Back to Top</a>
+		</main>
 
-		<div class="lightbox" id="lightbox">
-			<span class="lightbox-close">&times;</span>
+		<dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+			<button class="lightbox-close" type="button" aria-label="Close screenshot preview" autofocus>&times;</button>
 			<img class="lightbox-img" id="lightbox-img" alt="" />
-		</div>
-
-		<script>
-			document.querySelector(".cta-btn").addEventListener("click", () => {
-				window.scrollTo({ top: 0, behavior: "smooth" });
-			});
-		</script>
+		</dialog>
 		<script src="lightbox.js"></script>
 	</body>
 </html>

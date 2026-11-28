@@ -3,35 +3,36 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/png" href="images/flower.png" />
 		<link rel="stylesheet" href="projectdetail.css" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
 			rel="stylesheet" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
 			rel="stylesheet" />
 		<title>Silja Sihvo - OWOW Client Portal</title>
 	</head>
 	<body>
+		<main id="page-top" tabindex="-1" class="has-live-link">
 		<div class="back-wrapper">
 			<a href="index.html#project-owow" class="back-btn">
 				<span class="back-arrow">&#8592;</span> Back
 			</a>
 		</div>
 
-		<section class="project-hero">
+		<div class="project-hero">
 			<img
-				src="/images/owow.png"
+				src="images/owow.png"
 				alt="OWOW Portal Mockup"
 				class="hero-img" />
-		</section>
+		</div>
 
 		<section class="project-intro">
 			<h1>OWOW Client Portal</h1>
+			<a class="live-site-link" href="https://owow-budget-portal.vercel.app/" target="_blank" rel="noopener" aria-label="View live budget (opens in a new tab)">View live budget</a>
 
 			<div class="project-meta">
 				<div class="meta-item">
@@ -106,7 +107,7 @@
 			<div class="img-placeholder">
 				<span class="img-label">Key Insights from Research</span>
 				<img
-					src="/images/owow-research.png"
+					src="images/owow-research.png"
 					alt="Competitor analysis" />
 			</div>
 		</section>
@@ -134,7 +135,7 @@
 			<div class="img-placeholder">
 				<span class="img-label">1st and 2nd Design Iterations</span>
 				<img
-					src="/images/owow-design.png"
+					src="images/owow-design.png"
 					alt="OWOW Budget Page Design Iterations" />
 			</div>
 		</section>
@@ -181,7 +182,7 @@
 			</ul>
 			<div class="img-placeholder">
 				<span class="img-label">Budget Page Implementation</span>
-				<img src="/images/owow-budget.png" alt="OWOW Budget Page" />
+				<img src="images/owow-budget.png" alt="OWOW Budget Page" />
 			</div>
 		</section>
 
@@ -198,18 +199,13 @@
 			</p>
 		</section>
 
-		<div class="cta-btn">Back To Top</div>
+		<a class="cta-btn" href="#page-top">Back to Top</a>
+		</main>
 
-		<div class="lightbox" id="lightbox">
-			<span class="lightbox-close">&times;</span>
+		<dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+			<button class="lightbox-close" type="button" aria-label="Close screenshot preview" autofocus>&times;</button>
 			<img class="lightbox-img" id="lightbox-img" alt="" />
-		</div>
-
-		<script>
-			document.querySelector(".cta-btn").addEventListener("click", () => {
-				window.scrollTo({ top: 0, behavior: "smooth" });
-			});
-		</script>
+		</dialog>
 		<script src="lightbox.js"></script>
 	</body>
 </html>

@@ -3,14 +3,13 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/png" href="images/flower.png" />
 		<link rel="stylesheet" href="styles.css" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
 			rel="stylesheet" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
 			rel="stylesheet" />
@@ -21,16 +20,16 @@
 		<!-- Header -->
 		<header id="main-header">
 		<div class="logo">
-			<img src="/images/flower-outline.png" alt="Flower Logo" />
+			<img src="images/flower-outline.png" alt="" />
 		</div>
 
-		<button class="burger" id="burger-btn" aria-label="Toggle navigation">
+		<button type="button" class="burger" id="burger-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
 			<span></span>
 			<span></span>
 			<span></span>
 		</button>
 
-		<nav>
+		<nav id="site-nav" aria-label="Main navigation">
 			<ul class="nav-links">
 			<li><a href="#about">About</a></li>
 			<li><a href="#skills">Skills</a></li>
@@ -40,8 +39,9 @@
 		</nav>
 		</header>
 
+		<main>
 		<!-- Hero -->
-		<section class="hero-wrapper">
+		<section class="hero-wrapper" id="page-top" tabindex="-1">
 			<div class="hero-section container">
 				<ul class="role-list">
 					<li>STUDENT</li>
@@ -62,8 +62,8 @@
 			<div class="scroll-indicator">
 				<div class="scroll-line"></div>
 				<img
-					src="/images/flower.png"
-					alt="Scroll Down"
+					src="images/flower.png"
+					alt=""
 					class="scroll-icon" />
 			</div>
 		</section>
@@ -72,7 +72,7 @@
 		<section class="about" id="about">
 			<div class="about-content container reveal">
 				<div>
-					<h4>01 - ABOUT</h4>
+					<p class="section-kicker">01 - ABOUT</p>
 					<h2>A Little About Me</h2>
 					<p>
 						I am a 2nd year Associate Degree student at
@@ -98,37 +98,37 @@
 						constantly improving at writing clean code.
 					</p>
 				<div class="about-bottom">
-					<img src="/images/flowers.png" alt="Flowers" />
+					<img src="images/flowers.png" alt="" />
 					<div class="about-icons">
-						<a href="https://www.linkedin.com/in/silja-sihvo-7ab629388/" target="_blank">
-							<img src="/images/linkedin.png" alt="LinkedIn" />
+						<a href="https://www.linkedin.com/in/silja-sihvo-7ab629388/" target="_blank" rel="noopener">
+							<img src="images/linkedin.png" alt="LinkedIn" />
 						</a>
-						<a href="https://github.com/siljasihvo" target="_blank">
-							<img src="/images/github.png" alt="GitHub" />
+						<a href="https://github.com/siljasihvo" target="_blank" rel="noopener">
+							<img src="images/github.png" alt="GitHub" />
 						</a>
 					</div>
 				</div>
 				</div>
-				<img src="/images/selfie.png" alt="Selfie" class="selfie" />
+				<img src="images/selfie.png" alt="Silja Sihvo" class="selfie" />
 			</div>
 		</section>
 
 		<!-- Skills -->
 		<section class="skills-section reveal" id="skills">
 			<div class="container">
-				<h4>02 - SKILLS</h4>
+				<p class="section-kicker">02 - SKILLS</p>
 				<h2>What I Bring to the Table</h2>
 
 				<div class="skills-list">
 					<div class="skill-card">
 						<div class="skill-header">
-							<span class="skill-title"
-								>Frontend Development</span
+							<h3 class="skill-title"
+								>Frontend Development</h3
 							>
 							<span class="skill-icon">
 								<img
-									src="/images/frontend.png"
-									alt="Code Icon" />
+									src="images/frontend.png"
+									alt="" />
 							</span>
 						</div>
 						<p class="skill-description">
@@ -147,11 +147,11 @@
 
 					<div class="skill-card">
 						<div class="skill-header">
-							<span class="skill-title">UI/UX Design</span>
+							<h3 class="skill-title">UI/UX Design</h3>
 							<span class="skill-icon">
 								<img
-									src="/images/design.png"
-									alt="Design Icon" />
+									src="images/design.png"
+									alt="" />
 							</span>
 						</div>
 						<p class="skill-description">
@@ -172,17 +172,17 @@
 		<!-- Projects -->
 		<section class="projects reveal" id="projects">
 			<div class="container">
-				<h4>03 - PROJECTS</h4>
+				<p class="section-kicker">03 - PROJECTS</p>
 				<h2>Selected Projects</h2>
 
-				<div class="project-card">
+				<div class="project-card" id="project-wasabi">
 					<img
-						src="/images/project4.png"
+						src="images/project4.png"
 						alt="WasabiHub Website"
 						class="project-img" />
 					<div class="project-info">
-						<h4 class="project-category">UI/UX DESIGN</h4>
-						<h2>WasabiHub & Wasabi Charity Cup</h2>
+						<p class="project-category">UI/UX DESIGN</p>
+						<h3>WasabiHub & Wasabi Charity Cup</h3>
 						<p>
 							A full homepage redesign for a Dutch Valorant streamer's community site, home to the annual Wasabi Charity Cup which raised &euro;8,645 for UMC Utrecht Wilhelmina Kinderziekenhuis. Focused on improving visual hierarchy, brand clarity, and giving the charity initiative the spotlight it deserves.
 						</p>
@@ -192,23 +192,23 @@
 							<span>UI Design</span>
 						</div>
 						<div class="project-buttons">
-							<a href="https://wasabihub.gg" target="_blank" class="view-btn">View Live</a>
-							<a href="project4.html" class="contact-btn project-outline-btn">Read More</a>
+							<a href="project4.html" aria-label="Read more about WasabiHub" class="view-btn">Read More</a>
+							<a href="https://wasabihub.gg" target="_blank" rel="noopener" class="contact-btn project-outline-btn" aria-label="View Live (opens in a new tab)">View Live</a>
 						</div>
 					</div>
 				</div>
 
 				<div class="project-divider">
 					<img
-						src="/images/flower.png"
-						alt="Flower"
+						src="images/flower.png"
+						alt=""
 						class="flower-icon" />
 				</div>
 
 				<div class="project-card project-card--reverse" id="project-owow">
 					<div class="project-info">
-						<h4 class="project-category">WEB DEVELOPMENT</h4>
-						<h2>OWOW Client Portal</h2>
+						<p class="project-category">WEB DEVELOPMENT</p>
+						<h3>OWOW Client Portal</h3>
 						<p>
 							A portal built for clients to get a live view of
 							their project status, budget, team contacts,
@@ -222,32 +222,31 @@
 							<span>Recharts</span>
 						</div>
 						<div class="project-buttons">
-							<a href="https://owow-portal.vercel.app/admin/clients/a1b2c3d4-e5f6-7890-abcd-ef1234567890/budget" target="_blank" class="view-btn">View Budget Live</a>
-							<a href="https://owow-portal.vercel.app/client/dashboard" target="_blank" class="contact-btn project-outline-btn">View Dashboard Live</a>
-							<a href="project3.html" class="contact-btn project-outline-btn">Read More</a>
+							<a href="project3.html" aria-label="Read more about OWOW Client Portal" class="view-btn">Read More</a>
+							<a href="https://owow-budget-portal.vercel.app/" target="_blank" rel="noopener" class="contact-btn project-outline-btn" aria-label="View Budget Live (opens in a new tab)">View Budget Live</a>
 						</div>
 					</div>
 					<img
-						src="/images/project3.png"
+						src="images/project3.png"
 						alt="OWOW Client Portal"
 						class="project-img" />
 				</div>
 
 				<div class="project-divider">
 					<img
-						src="/images/flower.png"
-						alt="Flower"
+						src="images/flower.png"
+						alt=""
 						class="flower-icon" />
 				</div>
 
 				<div class="project-card" id="project-easykitchen">
 					<img
-						src="/images/project1.png"
+						src="images/project1.png"
 						alt="EasyKitchen App"
 						class="project-img" />
 					<div class="project-info">
-						<h4 class="project-category">WEB DEVELOPMENT</h4>
-						<h2>EasyKitchen Organisation App</h2>
+						<p class="project-category">WEB DEVELOPMENT</p>
+						<h3>EasyKitchen Organisation App</h3>
 						<p>
 							A website that monitors food freshness and storage
 							locations. Built to solve organisation in your
@@ -257,28 +256,28 @@
 						<div class="project-tags">
 							<span>Vue</span>
 							<span>Pinia</span>
-							<span>Javascript</span>
+							<span>JavaScript</span>
 							<span>HTML/CSS</span>
 						</div>
 						<div class="project-buttons">
-							<a href="https://i552394.luna.fhict.nl/easy-kitchen/" target="_blank" class="view-btn">View Live</a>
-							<a href="project1.html" class="contact-btn project-outline-btn">Read More</a>
-							<a href="https://github.com/siljasihvo/easy-kitchen-frontend" target="_blank" class="contact-btn project-outline-btn">View Repository</a>
+							<a href="project1.html" aria-label="Read more about EasyKitchen" class="view-btn">Read More</a>
+							<a href="https://i552394.luna.fhict.nl/easy-kitchen/" target="_blank" rel="noopener" class="contact-btn project-outline-btn" aria-label="View Live (opens in a new tab)">View Live</a>
+							<a href="https://github.com/siljasihvo/easy-kitchen-frontend" target="_blank" rel="noopener" class="contact-btn project-outline-btn" aria-label="View Repository (opens in a new tab)">View Repository</a>
 						</div>
 					</div>
 				</div>
 
 				<div class="project-divider">
 					<img
-						src="/images/flower.png"
-						alt="Flower"
+						src="images/flower.png"
+						alt=""
 						class="flower-icon" />
 				</div>
 
 				<div class="project-card project-card--reverse" id="project-cz">
 					<div class="project-info">
-						<h4 class="project-category">UI/UX DESIGN</h4>
-						<h2>CZ ZorgVinder Improvement</h2>
+						<p class="project-category">UI/UX DESIGN</p>
+						<h3>CZ ZorgVinder Improvement</h3>
 						<p>
 							A design enhancement that transforms the CZ
 							ZorgVinder into an empathetic, accessible guide for
@@ -292,11 +291,11 @@
 							<span>User Research</span>
 						</div>
 						<div class="project-buttons">
-							<a href="project2.html" class="view-btn">Read More</a>
+							<a href="project2.html" aria-label="Read more about CZ ZorgVinder" class="view-btn">Read More</a>
 						</div>
 					</div>
 					<img
-						src="/images/project2.png"
+						src="images/project2.png"
 						alt="CZ ZorgVinder"
 						class="project-img" />
 				</div>
@@ -308,24 +307,26 @@
 		
 		<section class="contact reveal" id="contact">
 			<div class="contact-container">
-				<h4>04 - CONTACT</h4>
+				<p class="section-kicker">04 - CONTACT</p>
 				<h2>Let's Create Something Together</h2>
 				<p>
 					I am currently looking for internship opportunities for next
 					fall. If you think I would be a good fit for your team,
 					let's chat about it!
 				</p>
-				<img src="/images/stuff.png" class="stuff">
+				<img src="images/stuff.png" class="stuff" alt="" />
 				<div class="contact-socials">
-					<a href="https://www.linkedin.com/in/silja-sihvo-7ab629388/" target="_blank">
-						<img src="/images/linkedin.png" alt="LinkedIn" />
+					<a href="https://www.linkedin.com/in/silja-sihvo-7ab629388/" target="_blank" rel="noopener">
+						<img src="images/linkedin.png" alt="LinkedIn" />
 					</a>
-					<a href="https://github.com/siljasihvo" target="_blank">
-						<img src="/images/github.png" alt="GitHub" />
+					<a href="https://github.com/siljasihvo" target="_blank" rel="noopener">
+						<img src="images/github.png" alt="GitHub" />
 					</a>
 				</div>
-				<div class="cta-btn">Back To Start</div>
+				<a class="cta-btn" href="#page-top">Back to Top</a>
 		</section>
+
+		</main>
 
 		<!-- Footer -->
 		<footer>

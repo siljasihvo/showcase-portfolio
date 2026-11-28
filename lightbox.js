@@ -1,25 +1,25 @@
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightbox-img");
+let trigger;
 
-document
-    .querySelectorAll(".img-placeholder img, .section-img")
-    .forEach((img) => {
-        img.addEventListener("click", () => {
-            lightboxImg.src = img.src;
-            lightboxImg.alt = img.alt;
-            lightbox.classList.add("active");
-            document.body.style.overflow = "hidden";
-        });
+document.querySelectorAll(".img-placeholder img, .section-img").forEach((img) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "screenshot-trigger";
+    button.setAttribute("aria-label", `Enlarge screenshot: ${img.alt}`);
+    button.setAttribute("aria-haspopup", "dialog");
+    img.before(button);
+    button.append(img);
+    button.addEventListener("click", () => {
+        trigger = button;
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.showModal();
     });
-
-lightbox.addEventListener("click", () => {
-    lightbox.classList.remove("active");
-    document.body.style.overflow = "";
 });
 
-document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && lightbox.classList.contains("active")) {
-        lightbox.classList.remove("active");
-        document.body.style.overflow = "";
-    }
+lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
+lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) lightbox.close();
 });
+lightbox.addEventListener("close", () => trigger?.focus());
