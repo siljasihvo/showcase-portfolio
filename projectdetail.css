@@ -250,7 +250,7 @@ span {
     cursor: zoom-in;
 }
 
-.screenshot-trigger img {
+.screenshot-trigger img:not(.hero-img) {
     display: block;
     width: 100%;
     height: auto;

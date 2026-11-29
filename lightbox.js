@@ -2,7 +2,7 @@ const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightbox-img");
 let trigger;
 
-document.querySelectorAll(".img-placeholder img, .section-img").forEach((img) => {
+document.querySelectorAll(".hero-img, .img-placeholder img, .section-img").forEach((img) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "screenshot-trigger";
